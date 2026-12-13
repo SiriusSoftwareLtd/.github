@@ -9,16 +9,15 @@
   <p>Welcome to the official GitHub organization of Sirius.🌌</p>
 
   <a href="https://sirius.menu">🌐 Visit our website</a> · 
-  <a href="https://apply.sirius.menu/">🚀 Apply to join us!</a>
 
   <hr>
   
   ## 🌠 Latest Updates
-  **Join [our discord](https://discord.gg/sirius)** to stay up-to-date with all things Sirius!
+  **Join [our discord](https://sirius.menu/discord)** to stay up-to-date with all things Sirius!
 
   ## ⚠️ Be Prepared!
   There are lots of cool things in the works right now! - Max 👍
 
   <br>
-  <sub>© Sirius. 2026 All rights reserved.</sub><br>
+  <sub>© Sirius International Limited. 2027 All rights reserved.</sub><br>
 </div>
